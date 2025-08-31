@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>language</title>
+</head>
+<body>
+    <label> What language was created to add interactivity to the Web? : 
+        <input class="language" type="text"></input></label>
+    
+    <script>
+        alert(" What language was created to add interactivity to the Web?");
+        alert(document.querySelector('.language'));
+        var txtLanguage = document.querySelector('.language');
+        txtLanguage.addEventListener('focusout',
+        (event) => { alert(txtLanguage.value) });
+        
+
+        var libraryChoice = prompt(" what code library they would prefer?(Vue, React or jQuery)");
+        alert("you chose: " + libraryChoice)
+
+
+    </script>
+</body>    
+</html>
